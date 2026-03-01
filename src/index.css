@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme{
+  --color-primary: #17181d;
+  --color-secondary: #292c35;
+  --color-accent: #87ceeb;
+}
+
+
+@layer utilities {
+  .shadow-blackAndGray {
+    box-shadow: inset 5px -5px 5px #101215,
+    inset -5px 5px 5px #424655;
+  }
+  .shadow-blackAndBlue {
+    box-shadow: inset 5px -3px 5px #101215,
+    inset -5px 5px 5px #87ceeb;
+  }
+}
+.active{
+  background-color: #87ceeb;
+  color: #101215;
+}
+.album.active{
+  background-color: #292c35;
+}
